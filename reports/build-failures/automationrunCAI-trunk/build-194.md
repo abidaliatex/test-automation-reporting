@@ -1,12 +1,12 @@
 ## Build Summary
 
-Build: [194](https://crossadv.atex.com/jenkins/job/automationrunCAI-trunk/194/)  
-Date: 2026-12-03 03:04:12 UTC  
-Status: UNSTABLE  
-Total Tests: 260  
-Passed: 245  
-Failed: 15  
-Pass Rate: 94.2%
+- Build: [194](https://crossadv.atex.com/jenkins/job/automationrunCAI-trunk/194/)
+- Date: 2026-12-03 03:04:12 UTC
+- Status: UNSTABLE
+- Total Tests: 260
+- Passed: 245
+- Failed: 15
+- Pass Rate: 94.2%
 
 ---
 
@@ -27,8 +27,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - Both responses report no ad space found for variant ID `3`.
 
-**Impact:** 2 failures  
-**Confidence:** High
+**Impact:** 2 failures · **Confidence:** High
 
 ## Adapters GET returns unexpected HTTP errors
 
@@ -44,8 +43,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - Jenkins reports status-code assertion failures; the underlying causes are not established by the test output.
 
-**Impact:** 2 failures  
-**Confidence:** Low
+**Impact:** 2 failures · **Confidence:** Low
 
 ## Base GET responses differ from expected data
 
@@ -61,8 +59,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - Both failures are response-field assertions in `base.feature`.
 
-**Impact:** 2 failures  
-**Confidence:** Medium
+**Impact:** 2 failures · **Confidence:** Medium
 
 ## Customer GET responses differ from expected data
 
@@ -79,8 +76,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - `tc_cust29` expected 2 values but received 4; the other two cases failed response-field comparisons.
 
-**Impact:** 3 failures  
-**Confidence:** Medium
+**Impact:** 3 failures · **Confidence:** Medium
 
 ## DWL GET responses differ from expected data
 
@@ -96,8 +92,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - Jenkins reports a body comparison failure and a collection-size mismatch.
 
-**Impact:** 2 failures  
-**Confidence:** Medium
+**Impact:** 2 failures · **Confidence:** Medium
 
 ## MC order PATCH uses a zero order number
 
@@ -112,8 +107,7 @@ Pass Rate: 94.2%
 **Evidence:**
 - API validation reports that `ono` must not be null or zero.
 
-**Impact:** 1 failure  
-**Confidence:** High
+**Impact:** 1 failure · **Confidence:** High
 
 ## Print order POST fails during service-fee loading
 
@@ -130,5 +124,4 @@ Pass Rate: 94.2%
 **Evidence:**
 - All three failures report `FServprices` could not be lazily initialized because there was no active session.
 
-**Impact:** 3 failures  
-**Confidence:** High
+**Impact:** 3 failures · **Confidence:** High
