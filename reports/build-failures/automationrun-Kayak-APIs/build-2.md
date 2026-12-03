@@ -2,7 +2,8 @@
 
 ## Build Summary
 
-Build: [2](https://crossadv.atex.com/jenkins/job/automationrun-Kayak-APIs/2/) | Date: 2026-12-03 | Status: UNSTABLE  
+Build: [2](https://crossadv.atex.com/jenkins/job/automationrun-Kayak-APIs/2/) | Date: 2026-12-03 | Status: UNSTABLE
+
 Total Tests: 8 | Passed: 8 | Failed: 0 | Pass Rate: 100%
 
 ### Failing Tests / Steps
