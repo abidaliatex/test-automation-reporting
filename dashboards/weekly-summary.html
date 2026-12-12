@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weekly Test Failure Summary — 2026-11-27 → 2026-12-03</title>
+  <title>Weekly Test Failure Summary — 2026-12-04 → 2026-12-10</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #24292f; background: #f6f8fa; margin: 0; padding: 24px; }
@@ -33,109 +33,33 @@
 <body>
 <div class="container">
   <h1>Weekly Test Failure Summary</h1>
-  <p class="meta"><strong>Period:</strong> 2026-11-27 → 2026-12-03</p>
-  <p class="meta"><strong>Generated:</strong> 2026-12-04</p>
-  <p class="meta"><strong>Observed builds:</strong> 9 | <strong>Failed/Unstable builds:</strong> 9 | <strong>Jobs affected:</strong> 6 | <strong>JUnit failures:</strong> 73 | <strong>Console-only failures:</strong> 3</p>
+  <p class="meta"><strong>Period:</strong> 2026-12-04 → 2026-12-10 (UTC)<br />
+  <strong>Generated:</strong> 2026-12-11<br />
+  <strong>Observed builds:</strong> 0 | <strong>Jobs with reports:</strong> 0</p>
+  <p>No build failure reports in <code>reports/build-failures/</code> are dated within this period. This does not establish whether builds ran or passed.</p>
   <hr />
   <h2>Root Cause Groups</h2>
-  <p>The failure totals below include the three console-only scenarios from Order Creation, which are not included in the Jenkins JUnit totals. The 73 JUnit failures reconcile to the build summaries.</p>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Root Cause</th><th>Affected Jobs</th><th>Total Failures</th><th>First Seen</th><th>Still Active</th><th>Confidence</th></tr></thead>
-    <tbody>
-      <tr><td>Subscription-order controls did not become clickable</td><td><code>automationRunMiscellaneousCases-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Subscription action missing from order row</td><td><code>automationRunMiscellaneousCases-trunk</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>EAN value was not visible</td><td><code>automationRunMiscellaneousCases-trunk</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>UI controls unavailable to automation</td><td><code>automationRunOrderCreation-trunk</code></td><td>23</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Job Notes values missing from search results</td><td><code>automationRunOrderCreation-trunk</code></td><td>4</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Online Job Notes input file unavailable</td><td><code>automationRunOrderCreation-trunk</code></td><td>6</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>UI clicks intercepted</td><td><code>automationRunOrderCreation-trunk</code></td><td>7</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Sales Forecast orders not found</td><td><code>automationRunOrderCreation-trunk</code></td><td>2</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Undefined Cucumber steps</td><td><code>automationRunOrderCreation-trunk</code></td><td>2</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Commission-order customer query returned no rows</td><td><code>automationRunOrderCreation-trunk</code></td><td>1</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Console-only customer-agreement mismatch</td><td><code>automationRunOrderCreation-trunk</code></td><td>1</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Generated Order Report Data Verification</td><td><code>automationRunOrderReportVerification-trunk</code></td><td>4</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Filtered Order Number Mismatch</td><td><code>automationRunOrderReportVerification-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Online Stock Criteria Count Mismatch</td><td><code>automationRunOrderReportVerification-trunk</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Net Column Visibility Timeout</td><td><code>automationRunOrderReportVerification-trunk</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Stock Orders filter-save dialog timeout</td><td><code>automationRunReports-trunk</code></td><td>1</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Offer report data mismatch</td><td><code>automationRunReports-trunk</code></td><td>1</td><td>2026-12-02</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Missing ad space for variant 3</td><td><code>automationrunCAI-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Adapters GET returns unexpected HTTP errors</td><td><code>automationrunCAI-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-low">Low</span></td></tr>
-      <tr><td>Base GET responses differ from expected data</td><td><code>automationrunCAI-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>Customer GET responses differ from expected data</td><td><code>automationrunCAI-trunk</code></td><td>3</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>DWL GET responses differ from expected data</td><td><code>automationrunCAI-trunk</code></td><td>2</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-medium">Medium</span></td></tr>
-      <tr><td>MC order PATCH uses a zero order number</td><td><code>automationrunCAI-trunk</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Print order POST fails during service-fee loading</td><td><code>automationrunCAI-trunk</code></td><td>3</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Empty Cucumber JUnit report</td><td><code>automationrun-Kayak-APIs</code></td><td>1</td><td>2026-12-03</td><td><span class="badge-active-no">No</span></td><td><span class="badge-high">High</span></td></tr>
-      <tr><td>Kayak builds unstable despite passing JUnit tests</td><td><code>automationrun-Kayak-APIs</code></td><td>0</td><td>2026-12-03</td><td><span class="badge-active-yes">Yes</span></td><td><span class="badge-low">Low</span></td></tr>
-    </tbody>
-  </table></div>
+  <p>No root cause groups were reported for this period. Current failure and resolution status is unknown.</p>
   <hr />
   <h2>Root Cause Group Details</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Root Cause</th><th>Affected Feature Files &amp; Scenarios</th></tr></thead>
-    <tbody>
-      <tr><td>Subscription-order controls did not become clickable</td><td><code>subscriptionorder.feature</code> — <code>TC_SUB_PRINT_OR_01</code> (issue-date selection) and <code>tc_subsord15</code> (add-line confirmation); Selenium timed out waiting for buttons.</td></tr>
-      <tr><td>Subscription action missing from order row</td><td><code>subscriptionorder.feature</code> — <code>tc_subsord03</code>; the Subscribe action was not found in the matching order row.</td></tr>
-      <tr><td>EAN value was not visible</td><td><code>subscriptionorder.feature</code> — <code>tc_subsord10</code>; timed out waiting for the expected EAN.</td></tr>
-      <tr><td>UI controls unavailable to automation</td><td><code>createorder.feature</code> — <code>tc_cno50</code>, <code>tc_cno52</code>, <code>tc_cno53</code>, <code>tc_cno54</code>, <code>tc_cno56</code>, <code>tc_cno58</code>, <code>tc_cno60</code>, <code>tc_cno66</code>, <code>tc_cno69</code>, <code>tc_cno70</code>, <code>tc_cno72</code>, <code>tc_cno74</code> (material accordion); <code>jobNotes.feature</code> — <code>tc_jobNotes01</code>, <code>tc_jobNotes03</code>–<code>tc_jobNotes06</code> (edit button); <code>revisedOrder.feature</code> — <code>tc_revonline02</code>, <code>tc_revonline03</code> (Revise control); <code>duplicateOrders.feature</code> — <code>tc_cno01</code> (save button); <code>onlineorder.feature</code> — <code>tc_lineitem02</code>, <code>tc_lineitem03</code> (edit control); <code>onlineJob.feature</code> — <code>tc_onlinejobtype01</code> (job-type control).</td></tr>
-      <tr><td>Job Notes values missing from search results</td><td><code>jobNotes.feature</code> — <code>tc_jobNotes02</code>, <code>tc_jobNotes07</code>, <code>tc_jobNotes08</code>, <code>tc_jobNotes09</code>; expected <code>Automation</code>, but search returned an empty value.</td></tr>
-      <tr><td>Online Job Notes input file unavailable</td><td><code>onlineJobNotes.feature</code> — <code>tc_jobNotes01</code>–<code>tc_jobNotes06</code>; <code>onlinejobNotes.csv</code> was not found.</td></tr>
-      <tr><td>UI clicks intercepted</td><td><code>toporder.feature</code> — <code>tc_topord02</code>–<code>tc_topord06</code> (5 JUnit failures); <code>EditorAdsClass.feature</code> — <code>tc_editor07</code>, and <code>wordcount.feature</code> — <code>tc_wordcount03</code> (2 console-only scenarios excluded from JUnit totals); another element intercepted the clicks.</td></tr>
-      <tr><td>Sales Forecast orders not found</td><td><code>salesForecast.feature</code> — <code>tc_sf_order01</code>, <code>tc_sf03</code>; <code>SF_LessAmount</code> was not found in Recent Orders.</td></tr>
-      <tr><td>Undefined Cucumber steps</td><td><code>minmaxplacementcol.feature</code> — <code>tc_minplacol01</code>; <code>salesForecast.feature</code> — <code>tc_sf04</code>; the database max-value update and opening-a-forecast steps were undefined.</td></tr>
-      <tr><td>Commission-order customer query returned no rows</td><td><code>commissionorders.feature</code> — <code>tc_commord01</code>; the query returned “Result set after last row.”</td></tr>
-      <tr><td>Console-only customer-agreement mismatch</td><td><code>createorder.feature</code> — <code>tc_cno82</code>; expected <code>Studio production</code> but found <code>In house production</code>. This console-only scenario is excluded from JUnit totals.</td></tr>
-      <tr><td>Generated Order Report Data Verification</td><td><code>createorder.feature</code> — “User verify generated report data ‘Order Data’” (test-case ID not exposed); expected Net values differed, and invoice-column verification accessed an out-of-range index (4 failures).</td></tr>
-      <tr><td>Filtered Order Number Mismatch</td><td><code>printstockoforders.feature</code> — “User verify filtered order no ‘OnlyOrder’” (test-case ID not exposed); found order numbers when none were expected (2 failures).</td></tr>
-      <tr><td>Online Stock Criteria Count Mismatch</td><td><code>onlinestockoforders.feature</code> — database criteria check (test-case ID not exposed); expected 1 result, found 2.</td></tr>
-      <tr><td>Net Column Visibility Timeout</td><td><code>stockOfOrdersCorrCode.feature</code> — generated report data check (test-case ID not exposed); timed out waiting for the Net column header.</td></tr>
-      <tr><td>Stock Orders filter-save dialog timeout</td><td><code>reports_stockoforders.feature</code> — “User Save created filter as ‘Filter Name’” (test-case ID unavailable); the dialog OK button did not become clickable.</td></tr>
-      <tr><td>Offer report data mismatch</td><td><code>report_offer.feature</code> — <code>tc_offer01</code>; generated report user value differed from the expected value.</td></tr>
-      <tr><td>Missing ad space for variant 3</td><td><code>adapters.feature</code>, <code>mc_orders.feature</code> — <code>tc_mc_ord_post_03</code>, <code>tc_mc_ord_post_05</code>; both POSTs expected HTTP 200 but received HTTP 400 because no ad space was found for variant 3.</td></tr>
-      <tr><td>Adapters GET returns unexpected HTTP errors</td><td><code>adapters.feature</code> — <code>tc_getadapters02</code>, <code>tc_getadapters05</code>; expected HTTP 200 but received HTTP 400 and HTTP 500.</td></tr>
-      <tr><td>Base GET responses differ from expected data</td><td><code>base.feature</code> — <code>tc_getbase10</code>, <code>tc_getbase22</code>; response fields differed from expectations, including an unexpected <code>PROD2</code> value.</td></tr>
-      <tr><td>Customer GET responses differ from expected data</td><td><code>customerapi.feature</code> — <code>tc_cust24</code>, <code>tc_cust25</code>, <code>tc_cust29</code>; returned fields or collections differed (one response contained 4 values instead of 2).</td></tr>
-      <tr><td>DWL GET responses differ from expected data</td><td><code>dwl.feature</code> — <code>tc_getdwl01</code>, <code>tc_getdwl02</code>; response body and collection size differed from the expected fixture.</td></tr>
-      <tr><td>MC order PATCH uses a zero order number</td><td><code>mc_orders.feature</code> — <code>tc_mc_ord_patch_09</code>; request was rejected because <code>ono</code> was 0.</td></tr>
-      <tr><td>Print order POST fails during service-fee loading</td><td><code>print_orders.feature</code> — <code>tc_print_ord_post_01</code>, <code>tc_print_ord_post_07</code>, <code>tc_print_ord_post_08</code>; lazy initialization of <code>FServprices</code> failed without an active session.</td></tr>
-      <tr><td>Empty Cucumber JUnit report</td><td><code>automationrun-Kayak-APIs</code>, build 1 — Jenkins recorded a zero-byte <code>Cucumber.xml</code> report (1 failed report entry; scenario unknown). Later builds 2–4 did not report this failure.</td></tr>
-      <tr><td>Kayak builds unstable despite passing JUnit tests</td><td><code>automationrun-Kayak-APIs</code>, builds 2–4 — each was UNSTABLE with 8 passed and 0 failed tests. Build 3 processed no Cucumber JSON reports; build 4's Maven summary showed 0 tests while JUnit recorded 8 passed. The underlying reason remains unestablished.</td></tr>
-    </tbody>
-  </table></div>
+  <p>No affected feature files or scenarios were reported for this period.</p>
   <hr />
   <h2>Key Observations</h2>
   <ul>
-    <li>The nine builds cover 848 tests: 775 passed and 73 failed in JUnit, for a weighted pass rate of 91.4%.</li>
-    <li>All nine builds were UNSTABLE. Six builds reported JUnit failures; the other three were Kayak API builds with 0 JUnit failures.</li>
-    <li>Order Creation had 43 JUnit failures across seven groups. Three additional console-only scenarios are listed separately and are excluded from the JUnit total.</li>
-    <li>CAI contributed 15 failures across seven groups; Order Report Verification contributed 8 failures across four groups.</li>
-    <li>The empty Cucumber JUnit report was seen in Kayak build 1 but not builds 2–4; unstable status despite passing tests remained present in builds 2–4.</li>
+    <li>The most recent build reports available are dated 2026-12-03, outside this reporting period.</li>
+    <li>No pass rate, failure count, or active root cause status can be determined for this period from the available reports.</li>
   </ul>
   <hr />
   <h2>Recommended Actions</h2>
   <ol>
-    <li><strong>Stabilize Order Creation UI interactions</strong> — investigate unavailable controls and intercepted clicks; repair the missing Online Job Notes input file.</li>
-    <li><strong>Reconcile order/report data</strong> — review generated Net values, invoice columns, filtered-order results, online-stock counts, and the Stock Orders filter dialog.</li>
-    <li><strong>Verify subscription workflows</strong> — investigate issue-date/add-line controls, the missing Subscribe action, and EAN visibility.</li>
-    <li><strong>Fix CAI API and persistence failures</strong> — check ad-space fixtures, adapter responses, expected response data, order-number validation, and service-fee loading within an active session.</li>
-    <li><strong>Resolve Kayak report publishing and unstable statuses</strong> — investigate the empty JUnit/Cucumber reports and explain why builds remain UNSTABLE despite passing JUnit tests.</li>
+    <li>Check Jenkins for builds from this period and add any missing build failure reports.</li>
+    <li>Review the latest available reports for unresolved failures; do not assume earlier failures are fixed.</li>
   </ol>
   <hr />
   <h2>Latest Build Triage Snapshot</h2>
   <div class="table-wrap"><table>
-    <thead><tr><th>Build</th><th>Date</th><th>Status</th><th>Pass Rate</th></tr></thead>
-    <tbody>
-      <tr><td><a href="../reports/build-failures/automationRunMiscellaneousCases-trunk/build-163.md">automationRunMiscellaneousCases-trunk #163</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>96.3%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationRunOrderCreation-trunk/build-164.md">automationRunOrderCreation-trunk #164</a></td><td>2026-12-02</td><td><span class="badge-unstable">UNSTABLE</span></td><td>84.8%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationRunOrderReportVerification-trunk/build-168.md">automationRunOrderReportVerification-trunk #168</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>92.59%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationRunReports-trunk/build-164.md">automationRunReports-trunk #164</a></td><td>2026-12-02</td><td><span class="badge-unstable">UNSTABLE</span></td><td>96.2%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationrunCAI-trunk/build-194.md">automationrunCAI-trunk #194</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>94.2%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationrun-Kayak-APIs/build-1.md">automationrun-Kayak-APIs #1</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>92.3%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationrun-Kayak-APIs/build-2.md">automationrun-Kayak-APIs #2</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>100%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationrun-Kayak-APIs/build-3.md">automationrun-Kayak-APIs #3</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>100%</td></tr>
-      <tr><td><a href="../reports/build-failures/automationrun-Kayak-APIs/build-4.md">automationrun-Kayak-APIs #4</a></td><td>2026-12-03</td><td><span class="badge-unstable">UNSTABLE</span></td><td>100%</td></tr>
-    </tbody>
+    <thead><tr><th>Build ID</th><th>Date</th><th>Status</th><th>Failing Tests / Steps</th></tr></thead>
+    <tbody><tr><td>None reported</td><td>Not available</td><td>Unknown</td><td>Not available</td></tr></tbody>
   </table></div>
   <hr />
   <p class="footer-note">This dashboard is regenerated weekly from the build reports in <code>reports/build-failures/</code>.</p>
