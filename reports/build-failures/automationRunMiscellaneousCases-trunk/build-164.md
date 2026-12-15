@@ -2,7 +2,8 @@
 
 ## Build Summary
 
-Build: [164](https://crossadv.atex.com/jenkins/job/automationRunMiscellaneousCases-trunk/164/) | Date: 2026-12-15 03:33 UTC | Status: UNSTABLE  
+Build: [164](https://crossadv.atex.com/jenkins/job/automationRunMiscellaneousCases-trunk/164/) | Date: 2026-12-15 03:33 UTC | Status: UNSTABLE
+
 Total Tests: 108 | Passed: 106 | Failed: 2 | Pass Rate: 98.1%
 
 Counts are from the Jenkins test report; Maven logs 117 runs, including 9 skipped.
