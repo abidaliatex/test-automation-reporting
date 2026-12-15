@@ -2,7 +2,8 @@
 
 ## Build Summary
 
-Build ID: [169](https://crossadv.atex.com/jenkins/job/automationRunOrderReportVerification-trunk/169/) | Date: 2026-12-15 02:20:45 UTC | Status: UNSTABLE  
+Build ID: [169](https://crossadv.atex.com/jenkins/job/automationRunOrderReportVerification-trunk/169/) | Date: 2026-12-15 02:20:45 UTC | Status: UNSTABLE
+
 Total Tests: 132 | Passed: 100 | Failed: 8 | Skipped: 24 | Pass Rate: 92.6% of 108 executed
 
 ## Root Cause Groups
@@ -25,7 +26,8 @@ The groups describe observed failure patterns; the underlying causes are not est
 - `tc_vre13`: expected `7,905.60`, found `7,115.04`.
 - `tc_vre46`: expected `73.00`, found `71.00`; `tc_vre54` and `tc_vre56`: expected `103.00`, found `102.00`.
 
-**Impact:** 4 failures  
+**Impact:** 4 failures
+
 **Confidence:** High for the shared assertion pattern; low for the underlying cause.
 
 ## Filtered order number mismatch
@@ -42,7 +44,8 @@ The groups describe observed failure patterns; the underlying causes are not est
 - `tc_printvre08`: expected `[]`, found `[926332]`.
 - `tc_printvre11`: expected `[]`, found `[90000353]`.
 
-**Impact:** 2 failures  
+**Impact:** 2 failures
+
 **Confidence:** High for the shared assertion pattern; low for the underlying cause.
 
 ## Online line-item criteria mismatch
@@ -56,7 +59,8 @@ The groups describe observed failure patterns; the underlying causes are not est
 
 **Evidence:** `verifycriteria` failed at the “User verify specific criteria through DB” step.
 
-**Impact:** 1 failure  
+**Impact:** 1 failure
+
 **Confidence:** High for the assertion pattern; low for the underlying cause.
 
 ## Net column visibility timeout
@@ -70,5 +74,6 @@ The groups describe observed failure patterns; the underlying causes are not est
 
 **Evidence:** The visibility wait for the `Net` header expired after 10 seconds.
 
-**Impact:** 1 failure  
+**Impact:** 1 failure
+
 **Confidence:** High for the timeout; low for why the header was not visible.
