@@ -2,9 +2,9 @@
 
 ## Build Summary
 
-Build: [automationrunCAI-trunk #195](https://crossadv.atex.com/jenkins/job/automationrunCAI-trunk/195/)  
-Date: 2026-12-15 04:37:25 UTC | Status: UNSTABLE  
-Total Tests: 260 | Passed: 237 | Failed: 23 | Pass Rate: 91.2%
+- Build: [automationrunCAI-trunk #195](https://crossadv.atex.com/jenkins/job/automationrunCAI-trunk/195/)
+- Date: 2026-12-15 04:37:25 UTC | Status: UNSTABLE
+- Total Tests: 260 | Passed: 237 | Failed: 23 | Pass Rate: 91.2%
 
 ## Root Cause Groups
 
