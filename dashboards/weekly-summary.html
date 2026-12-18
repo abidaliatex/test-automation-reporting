@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weekly Test Failure Summary — 2026-12-04 → 2026-12-10</title>
+  <title>Weekly Test Failure Summary — 2026-12-11 → 2026-12-17</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #24292f; background: #f6f8fa; margin: 0; padding: 24px; }
@@ -32,37 +32,1340 @@
 </head>
 <body>
 <div class="container">
-  <h1>Weekly Test Failure Summary</h1>
-  <p class="meta"><strong>Period:</strong> 2026-12-04 → 2026-12-10 (UTC)<br />
-  <strong>Generated:</strong> 2026-12-11<br />
-  <strong>Observed builds:</strong> 0 | <strong>Jobs with reports:</strong> 0</p>
-  <p>No build failure reports in <code>reports/build-failures/</code> are dated within this period. This does not establish whether builds ran or passed.</p>
-  <hr />
-  <h2>Root Cause Groups</h2>
-  <p>No root cause groups were reported for this period. Current failure and resolution status is unknown.</p>
-  <hr />
-  <h2>Root Cause Group Details</h2>
-  <p>No affected feature files or scenarios were reported for this period.</p>
-  <hr />
-  <h2>Key Observations</h2>
-  <ul>
-    <li>The most recent build reports available are dated 2026-12-03, outside this reporting period.</li>
-    <li>No pass rate, failure count, or active root cause status can be determined for this period from the available reports.</li>
-  </ul>
-  <hr />
-  <h2>Recommended Actions</h2>
-  <ol>
-    <li>Check Jenkins for builds from this period and add any missing build failure reports.</li>
-    <li>Review the latest available reports for unresolved failures; do not assume earlier failures are fixed.</li>
-  </ol>
-  <hr />
-  <h2>Latest Build Triage Snapshot</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Build ID</th><th>Date</th><th>Status</th><th>Failing Tests / Steps</th></tr></thead>
-    <tbody><tr><td>None reported</td><td>Not available</td><td>Unknown</td><td>Not available</td></tr></tbody>
-  </table></div>
-  <hr />
-  <p class="footer-note">This dashboard is regenerated weekly from the build reports in <code>reports/build-failures/</code>.</p>
+<h1>Weekly Test Failure Summary</h1>
+<p><strong>Period:</strong> 2026-12-11 → 2026-12-17 (UTC)<br>
+<strong>Generated:</strong> 2026-12-18<br>
+<strong>Observed builds:</strong> 5 | <strong>Jobs with reports:</strong> 5 | <strong>Reported failures:</strong> 66</p>
+<p>The summary covers build failure reports dated within the period, not all Jenkins builds. The five reported builds are the latest builds of their respective jobs in Jenkins as checked on 2026-12-18. “Still Active” means present in that job's latest build; it does not establish a shared underlying cause.</p>
+<hr>
+<h2>Root Cause Groups</h2>
+<p>The groups below describe reported causes or observed failure patterns. Confidence refers to the observed pattern where the underlying cause is unconfirmed. Similar timeouts and mismatches are kept separate where a common cause is not established.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Root Cause / Failure Pattern</th>
+<th>Affected Jobs</th>
+<th style="text-align:right">Total Failures</th>
+<th>First Seen</th>
+<th>Still Active</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Missing online job notes test data</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">6</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>2. Print order edit control unavailable</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">5</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>3. Job notes value mismatch</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">4</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>4. Top order save clicks intercepted</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">5</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>5. Undefined Cucumber steps</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">2</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>6. Sales Forecast order not found</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">2</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>7. Other order UI waits</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">6</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-low">Low</span></td>
+</tr>
+<tr>
+<td>8. Commission database result exhausted</td>
+<td>automationRunOrderCreation-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>9. Net amount mismatch</td>
+<td>automationRunOrderReportVerification-trunk</td>
+<td style="text-align:right">4</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>10. Filtered order number mismatch</td>
+<td>automationRunOrderReportVerification-trunk</td>
+<td style="text-align:right">2</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>11. Online line-item criteria mismatch</td>
+<td>automationRunOrderReportVerification-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>12. Net column visibility timeout</td>
+<td>automationRunOrderReportVerification-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>13. Stock-of-orders filter confirmation timeout</td>
+<td>automationRunReports-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>14. Offer report data mismatch</td>
+<td>automationRunReports-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-14</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>15. Missing adspace for variant</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">2</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>16. Adapter mapped-order request rejected</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-low">Low</span></td>
+</tr>
+<tr>
+<td>17. Adapter mapped-adspaces exception</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>18. Response data differs from expectations</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">7</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>19. MC order update has zero order number</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>20. Negative activity tests expect different statuses</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">7</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>21. Print order lazy-loading exception</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">3</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>22. Print order requires payer EAN</td>
+<td>automationrunCAI-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>23. EAN value not visible</td>
+<td>automationRunMiscellaneousCases-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+<tr>
+<td>24. Subscription-order OK button not clickable</td>
+<td>automationRunMiscellaneousCases-trunk</td>
+<td style="text-align:right">1</td>
+<td>2026-12-15</td>
+<td><span class="badge-active-yes">Yes</span></td>
+<td><span class="badge-high">High</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>1. Missing online job notes test data</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>6</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td><span class="badge-high">High</span></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><code>NoSuchFileException: onlinejobNotes.csv</code> prevents source-file selection.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>onlineJobNotes.feature</code>
+<ul>
+<li><code>tc_jobNotes01</code>, <code>tc_jobNotes02</code>, <code>tc_jobNotes03</code>, <code>tc_jobNotes04</code>, <code>tc_jobNotes05</code>, <code>tc_jobNotes06</code> — User Testing Online Job Notes</li>
+</ul>
+</li>
+</ul>
+<h3>2. Print order edit control unavailable</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>5</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the observed wait</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The edit button did not become visible; the reason is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>jobNotes.feature</code>
+<ul>
+<li><code>tc_jobNotes01</code>, <code>tc_jobNotes03</code>, <code>tc_jobNotes04</code>, <code>tc_jobNotes05</code>, <code>tc_jobNotes06</code> — User Testing Job Notes</li>
+</ul>
+</li>
+</ul>
+<h3>3. Job notes value mismatch</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>4</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the mismatch</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The expected <code>Automation</code> value was empty; the underlying cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>jobNotes.feature</code>
+<ul>
+<li><code>tc_jobNotes02</code>, <code>tc_jobNotes07</code>, <code>tc_jobNotes08</code>, <code>tc_jobNotes09</code> — User Testing Job Notes</li>
+</ul>
+</li>
+</ul>
+<h3>4. Top order save clicks intercepted</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>5</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td><span class="badge-high">High</span></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A select-list element intercepted clicks on the save button.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>toporder.feature</code>
+<ul>
+<li><code>tc_topord02</code>, <code>tc_topord03</code>, <code>tc_topord04</code>, <code>tc_topord05</code>, <code>tc_topord06</code> — User Creates new order</li>
+</ul>
+</li>
+</ul>
+<h3>5. Undefined Cucumber steps</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>2</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td><span class="badge-high">High</span></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Steps for setting the column maximum and opening a Sales Forecast are undefined.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>minmaxplacementcol.feature</code>
+<ul>
+<li><code>tc_minplacol01</code> — User updated placement codes for automation execution</li>
+</ul>
+</li>
+<li><code>salesForecast.feature</code>
+<ul>
+<li><code>tc_sf_clean</code> — Delete Sales Forecast created for automation testing</li>
+</ul>
+</li>
+</ul>
+<h3>6. Sales Forecast order not found</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>2</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the missing order</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The expected order was absent from Recent Orders; the reason is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>salesForecast.feature</code>
+<ul>
+<li><code>tc_sf03</code> — Verify order within forecast amount links and saves normally</li>
+<li><code>tc_sf04</code> — Verify cumulative order amounts trigger info message on Sales Forecast</li>
+</ul>
+</li>
+</ul>
+<h3>7. Other order UI waits</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>6</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>Low for a common cause; high for the timeouts</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Save, edit, or search control waits timed out; these symptoms may have different causes.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>commissionorders.feature</code>
+<ul>
+<li><code>tc_commord02</code> — User creates new online order for verifying commision</li>
+</ul>
+</li>
+<li><code>createorder.feature</code>
+<ul>
+<li><code>tc_cno66</code> — User Creates new print order</li>
+<li><code>tc_cno01</code> — User Creates Module</li>
+</ul>
+</li>
+<li><code>duplicateOrders.feature</code>
+<ul>
+<li><code>tc_lineitem02</code>, <code>tc_lineitem03</code> — User Creates new order</li>
+</ul>
+</li>
+<li><code>onlineorder.feature</code>
+<ul>
+<li><code>tc_onlinecashorder01</code> — User Creates new online order</li>
+</ul>
+</li>
+</ul>
+<h3>8. Commission database result exhausted</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderCreation-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the exception</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A JDBC result set was read after its last row; the reason is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>commissionorders.feature</code>
+<ul>
+<li><code>tc_commord01</code> — User creates new online order for verifying commision</li>
+</ul>
+</li>
+</ul>
+<h3>9. Net amount mismatch</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderReportVerification-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>4</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the assertion pattern</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Generated report net amounts differed from expected values; the underlying cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>createorder.feature</code>
+<ul>
+<li><code>tc_vre13</code> — Combination order with two packets</li>
+<li><code>tc_vre46</code> — Automatic services, Auto Basic</li>
+<li><code>tc_vre54</code> — Auto Tribute Cross, select from gallery</li>
+<li><code>tc_vre56</code> — Auto Tribute Cross, choose file externally</li>
+</ul>
+</li>
+</ul>
+<h3>10. Filtered order number mismatch</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderReportVerification-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>2</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the assertion pattern</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>An order number was returned where an empty value was expected; the underlying cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>printstockoforders.feature</code>
+<ul>
+<li><code>tc_printvre08</code> — Verify newly created print product order</li>
+<li><code>tc_printvre11</code> — Verify newly created order with Correction cause</li>
+</ul>
+</li>
+</ul>
+<h3>11. Online line-item criteria mismatch</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderReportVerification-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the assertion</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Database criteria expected <code>1</code> but returned <code>2</code>; the underlying cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>onlinestockoforders.feature</code>
+<ul>
+<li><code>tc_onlinevre07</code> — Verify online stock of order with line item</li>
+</ul>
+</li>
+</ul>
+<h3>12. Net column visibility timeout</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunOrderReportVerification-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the timeout</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The Net column header did not become visible; the reason is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>stockOfOrdersCorrCode.feature</code>
+<ul>
+<li><code>tc_printver01</code> — Verify newly created order with Correction Code</li>
+</ul>
+</li>
+</ul>
+<h3>13. Stock-of-orders filter confirmation timeout</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunReports-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the timeout</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The filter's OK button did not become clickable; the underlying cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>reports_stockoforders.feature</code>
+<ul>
+<li><code>tc_pfa01</code> — Perform Filter Actions for Stock of Order</li>
+</ul>
+</li>
+</ul>
+<h3>14. Offer report data mismatch</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunReports-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the mismatch</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Expected and actual person values differed; both are redacted in the source report.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>report_offer.feature</code>
+<ul>
+<li><code>tc_offer01</code> — User verifying offer reports</li>
+</ul>
+</li>
+</ul>
+<h3>15. Missing adspace for variant</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>2</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the validation failure</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>HTTP 400 responses reported no adspace for variant <code>3</code>; the configuration cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>adapters.feature</code>
+<ul>
+<li><code>tc_mc_ord_post_05</code> — Create new order for adapter, online</li>
+</ul>
+</li>
+<li><code>mc_orders.feature</code>
+<ul>
+<li><code>tc_mc_ord_post_03</code> — Create new order, online</li>
+</ul>
+</li>
+</ul>
+<h3>16. Adapter mapped-order request rejected</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td><span class="badge-low">Low</span></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>HTTP 400 was returned instead of 200; no response error message was reported.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>adapters.feature</code>
+<ul>
+<li><code>tc_getadapters02</code> — Get mapped data about an order-line</li>
+</ul>
+</li>
+</ul>
+<h3>17. Adapter mapped-adspaces exception</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the exception</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A <code>NullPointerException</code> produced HTTP 500; its trigger is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>adapters.feature</code>
+<ul>
+<li><code>tc_getadapters05</code> — Get info about mapped adspaces</li>
+</ul>
+</li>
+</ul>
+<h3>18. Response data differs from expectations</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>7</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the mismatches</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Response values or collections differed from expectations; a common cause is not established.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>base.feature</code>
+<ul>
+<li><code>tc_getbase10</code> — Get all non-expired production flows for print</li>
+<li><code>tc_getbase22</code> — Get information about database version</li>
+</ul>
+</li>
+<li><code>customerapi.feature</code>
+<ul>
+<li><code>tc_cust29</code> — Get customer information objects, salesman and legal person combination</li>
+<li><code>tc_cust24</code> — Get customer activities</li>
+<li><code>tc_cust25</code> — Get salesman activities</li>
+</ul>
+</li>
+<li><code>dwl.feature</code>
+<ul>
+<li><code>tc_getdwl01</code> — Get Netsale rows</li>
+<li><code>tc_getdwl02</code> — Get Online rows</li>
+</ul>
+</li>
+</ul>
+<h3>19. MC order update has zero order number</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the validation failure</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The API rejected order number <code>0</code>; its source is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>mc_orders.feature</code>
+<ul>
+<li><code>tc_mc_ord_patch_09</code> — Update order, online</li>
+</ul>
+</li>
+</ul>
+<h3>20. Negative activity tests expect different statuses</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>7</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the status mismatches</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Tests expected HTTP 500 but received 400, 404, or 409; the intended API contract needs confirmation.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>post_customer_activities_all.feature</code>
+<ul>
+<li><code>tc_cust_activities_modified_04</code> — Get modified activities, invalid date</li>
+<li><code>tc_cust_activity_create_15</code> — Create activity, contact does not match customer</li>
+<li><code>tc_cust_activity_create_16</code> — Create activity, nonexistent campaign</li>
+<li><code>tc_cust_activity_addnote_03</code> — Add note, missing activity ID</li>
+<li><code>tc_cust_activity_addnote_04</code> — Add note, unknown activity ID</li>
+<li><code>tc_cust_activity_addasset_02</code> — Add asset, duplicate filename</li>
+<li><code>tc_cust_activity_addasset_08</code> — Add asset, missing file part</li>
+</ul>
+</li>
+</ul>
+<h3>21. Print order lazy-loading exception</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>3</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the exception</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><code>FServicefee.FServprices</code> could not be lazily initialized because no session was available; the session-handling cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>print_orders.feature</code>
+<ul>
+<li><code>tc_print_ord_post_01</code> — Create new print order</li>
+<li><code>tc_print_ord_post_07</code> — Create print order with orTypeofsplit</li>
+<li><code>tc_print_ord_post_08</code> — Create print order without orTypeofsplit</li>
+</ul>
+</li>
+</ul>
+<h3>22. Print order requires payer EAN</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationrunCAI-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the validation failure</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The API required a payer EAN; the data or configuration cause is unconfirmed.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>print_orders.feature</code>
+<ul>
+<li><code>tc_print_ord_post_09</code> — Create new module order, split</li>
+</ul>
+</li>
+</ul>
+<h3>23. EAN value not visible</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunMiscellaneousCases-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the timeout</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The expected EAN span did not become visible after saving; the cause is unknown.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>subscriptionorder.feature</code>
+<ul>
+<li><code>tc_subsord10</code> — User creating a subscription order</li>
+</ul>
+</li>
+</ul>
+<h3>24. Subscription-order OK button not clickable</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affected Jobs</td>
+<td>automationRunMiscellaneousCases-trunk</td>
+</tr>
+<tr>
+<td>Total Failures</td>
+<td>1</td>
+</tr>
+<tr>
+<td>First Seen</td>
+<td>2026-12-15</td>
+</tr>
+<tr>
+<td>Still Active</td>
+<td><span class="badge-active-yes">Yes</span></td>
+</tr>
+<tr>
+<td>Confidence</td>
+<td>High for the timeout</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Later attempts timed out at OK; an earlier attempt reported a <code>No Discount</code> / <code>No discount</code> mismatch.</li>
+</ul>
+<p><strong>Affected Feature Files &amp; Scenarios:</strong></p>
+<ul>
+<li><code>subscriptionorder.feature</code>
+<ul>
+<li><code>tc_subsord15</code> — User creating a subscription order</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>Key Observations</h2>
+<ul>
+<li>All five reported builds are UNSTABLE: 31 order-creation, 23 CAI, 8 order-report-verification, 2 reports, and 2 miscellaneous failures.</li>
+<li>The 66 failures are reported test results, not necessarily 66 independent underlying causes. Several groups combine symptoms without an established common cause.</li>
+<li>First Seen is the earliest date in this week's reports, not necessarily the first occurrence historically. Absence of other reports does not establish a pass rate or resolution for other jobs.</li>
+</ul>
+<h2>Recommended Actions</h2>
+<ol>
+<li>Restore the missing online job notes CSV and implement or correct the undefined Cucumber steps.</li>
+<li>Investigate order UI waits and intercepted clicks, then check the missing order and mismatched report data against test fixtures.</li>
+<li>Investigate the CAI lazy-loading exception and validation failures; confirm the intended HTTP status contract and expected response data.</li>
+<li>Check Jenkins for other builds in the period and review their results before drawing conclusions about unreported jobs.</li>
+</ol>
+<h2>Latest Build Triage Snapshot</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Build ID</th>
+<th>Date (UTC)</th>
+<th>Status</th>
+<th>Failing Tests / Steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../reports/build-failures/automationRunOrderCreation-trunk/build-165.md">automationRunOrderCreation-trunk #165</a></td>
+<td>2026-12-14 20:18</td>
+<td><span class="badge-unstable">UNSTABLE</span></td>
+<td>31 failures; missing CSV, UI waits, mismatches, undefined steps, and database exception</td>
+</tr>
+<tr>
+<td><a href="../reports/build-failures/automationRunOrderReportVerification-trunk/build-169.md">automationRunOrderReportVerification-trunk #169</a></td>
+<td>2026-12-15 02:20</td>
+<td><span class="badge-unstable">UNSTABLE</span></td>
+<td>8 failures; net, order number, and criteria mismatches; Net column wait</td>
+</tr>
+<tr>
+<td><a href="../reports/build-failures/automationRunReports-trunk/build-165.md">automationRunReports-trunk #165</a></td>
+<td>2026-12-14 20:06</td>
+<td><span class="badge-unstable">UNSTABLE</span></td>
+<td>2 failures; filter confirmation timeout and offer data mismatch</td>
+</tr>
+<tr>
+<td><a href="../reports/build-failures/automationrunCAI-trunk/build-195.md">automationrunCAI-trunk #195</a></td>
+<td>2026-12-15 04:37</td>
+<td><span class="badge-unstable">UNSTABLE</span></td>
+<td>23 failures; API validation, status and data mismatches, and exceptions</td>
+</tr>
+<tr>
+<td><a href="../reports/build-failures/automationRunMiscellaneousCases-trunk/build-164.md">automationRunMiscellaneousCases-trunk #164</a></td>
+<td>2026-12-15 03:33</td>
+<td><span class="badge-unstable">UNSTABLE</span></td>
+<td>2 failures; EAN visibility and OK button timeouts</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<p><em>This dashboard is regenerated weekly from the build reports in <code>reports/build-failures/</code>.</em></p>
 </div>
 </body>
 </html>
