@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weekly Test Failure Summary — 2026-12-18 → 2026-12-24</title>
+  <title>Weekly Test Failure Summary — 2026-12-25 → 2026-12-31</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #24292f; background: #f6f8fa; margin: 0; padding: 24px; }
@@ -32,8 +32,8 @@
 <body>
 <div class="container">
 <h1>Weekly Test Failure Summary</h1>
-<p><strong>Period:</strong> 2026-12-18 → 2026-12-24 (UTC)<br>
-<strong>Generated:</strong> 2026-12-25<br>
+<p><strong>Period:</strong> 2026-12-25 → 2026-12-31 (UTC)<br>
+<strong>Generated:</strong> 2027-01-01<br>
 <strong>Observed builds:</strong> 0 | <strong>Jobs with reports:</strong> 0 | <strong>Reported failures:</strong> 0</p>
 <p>The summary covers build failure reports dated within the period, not all Jenkins builds. No reports in the repository are dated within this period. Zero reported failures does not mean that no builds ran or failed.</p>
 <hr>
@@ -45,20 +45,39 @@
 </table></div>
 <h2>Key Observations</h2>
 <ul>
-<li>The most recent reports for the five jobs below are dated 2026-12-14 or 2026-12-15, outside this period.</li>
-<li>Jenkins confirmed on 2026-12-25 that those reports correspond to the latest build of each listed job. All five builds remain UNSTABLE; this does not establish the status of other jobs.</li>
+<li>The latest report is for <code>automationrunCAI-JAVA25-trunk</code> #1 on 2027-01-01, after this period. Its 45 reported failures comprise 44 scenario failures and one empty JUnit report.</li>
+<li>The other five reports in the snapshot are dated 2026-12-14 or 2026-12-15, before this period.</li>
+<li>Jenkins confirmed on 2027-01-01 that these are the latest builds of the six listed jobs, all UNSTABLE. This does not establish the status of other jobs.</li>
 <li>No current-period reports are available to assess new failure patterns or whether earlier root causes are still active.</li>
 </ul>
 <h2>Recommended Actions</h2>
 <ol>
 <li>Check Jenkins for builds and failures across all relevant jobs during the reporting period, and ensure their reports are available.</li>
-<li>Triage the latest unstable builds below and verify whether their failures persist in subsequent builds.</li>
+<li>Triage the post-period API and JUnit failures below, then verify whether they persist in subsequent builds.</li>
+<li>Review the older unstable builds and verify their current status after subsequent runs.</li>
 </ol>
+<h2>Post-period Failure Breakdown</h2>
+<p><a href="../reports/build-failures/automationrunCAI-JAVA25-trunk/build-1.md">automationrunCAI-JAVA25-trunk #1</a> reports these symptom groups on 2027-01-01; they are excluded from the weekly totals. Shared underlying causes are not proven.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Reported symptom</th><th style="text-align:right">Failures</th></tr></thead>
+<tbody>
+<tr><td>NMI endpoint or method unavailable</td><td style="text-align:right">8</td></tr>
+<tr><td>Activity negative-test status expectations</td><td style="text-align:right">6</td></tr>
+<tr><td>Duplicate asset accepted</td><td style="text-align:right">1</td></tr>
+<tr><td>Activity asset data or storage unavailable</td><td style="text-align:right">6</td></tr>
+<tr><td>Custom-field schema mismatch</td><td style="text-align:right">3</td></tr>
+<tr><td>Expected data or configuration differs</td><td style="text-align:right">9</td></tr>
+<tr><td>No adspace for order variant</td><td style="text-align:right">2</td></tr>
+<tr><td>Other API failures</td><td style="text-align:right">9</td></tr>
+<tr><td>Empty JUnit report</td><td style="text-align:right">1</td></tr>
+</tbody>
+</table></div>
 <h2>Latest Build Triage Snapshot</h2>
-<p>These are older builds, not builds observed during this reporting period.</p>
+<p>These builds are outside the reporting period; the first is newer and the others are older.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Build ID</th><th>Date (UTC)</th><th>Status</th><th>Failing Tests / Steps</th></tr></thead>
 <tbody>
+<tr><td><a href="../reports/build-failures/automationrunCAI-JAVA25-trunk/build-1.md">automationrunCAI-JAVA25-trunk #1</a></td><td>2027-01-01 13:15</td><td><span class="badge-unstable">UNSTABLE</span></td><td>44 scenario failures across API tests and one empty JUnit report</td></tr>
 <tr><td><a href="../reports/build-failures/automationRunOrderCreation-trunk/build-165.md">automationRunOrderCreation-trunk #165</a></td><td>2026-12-14 20:18</td><td><span class="badge-unstable">UNSTABLE</span></td><td>31 failures; missing CSV, UI waits, mismatches, undefined steps, and database exception</td></tr>
 <tr><td><a href="../reports/build-failures/automationRunOrderReportVerification-trunk/build-169.md">automationRunOrderReportVerification-trunk #169</a></td><td>2026-12-15 02:20</td><td><span class="badge-unstable">UNSTABLE</span></td><td>8 failures; net, order number, and criteria mismatches; Net column wait</td></tr>
 <tr><td><a href="../reports/build-failures/automationRunReports-trunk/build-165.md">automationRunReports-trunk #165</a></td><td>2026-12-14 20:06</td><td><span class="badge-unstable">UNSTABLE</span></td><td>2 failures; filter confirmation timeout and offer data mismatch</td></tr>
