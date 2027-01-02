@@ -4,7 +4,8 @@
 
 ## Summary
 
-Build: [automationrunCAI-JAVA25-trunk #2](https://crossadv.atex.com/jenkins/job/automationrunCAI-JAVA25-trunk/2/) (UNSTABLE, 2027-01-02 UTC)  
+Build: [automationrunCAI-JAVA25-trunk #2](https://crossadv.atex.com/jenkins/job/automationrunCAI-JAVA25-trunk/2/) (UNSTABLE, 2027-01-02 UTC)
+
 Total Tests: 260 | Passed: 215 | Failed: 45 | Pass Rate: 82.7%
 
 ## Root Cause Groups
